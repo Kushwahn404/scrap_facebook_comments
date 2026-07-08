@@ -1,0 +1,6 @@
+2026/07/08-12:28:06.089 314c Reusing MANIFEST C:\Users\admin\Documents\scrap_facebook_comments\facebook_comment_bot\browser_profile\Default\Local Storage\leveldb/MANIFEST-000001
+2026/07/08-12:28:06.096 314c Recovering log #88
+2026/07/08-12:28:06.098 314c Reusing old log C:\Users\admin\Documents\scrap_facebook_comments\facebook_comment_bot\browser_profile\Default\Local Storage\leveldb/000088.log 
+2026/07/08-12:29:06.114 2d44 Level-0 table #93: started
+2026/07/08-12:29:06.117 2d44 Level-0 table #93: 15294 bytes OK
+2026/07/08-12:29:06.121 2d44 Delete type=0 #88
